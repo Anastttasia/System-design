@@ -9,7 +9,7 @@ interface IProps {
 }
 
 const UiButton = (props: IProps) => {
-    const { onClick, children, disabled = false, theme } = props;
+    const { onClick, children, disabled = false, theme = "contained" } = props;
 
     return (
         <button

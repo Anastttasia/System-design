@@ -1,11 +1,14 @@
 .wrapper {
+    --color-primary: #242424;
+    --color-on-primary: #fff;
+    --color-link: #4d4dfc;
+
     padding: 6px 10px;
     border-radius: 6px;
     border: none;
-    background: #242424;
-    color: #fff;
     cursor: pointer;
-    transition: 0.4s;
+    transition: opacity 0.4s;
+    background: none;
 }
 
 .wrapper:hover {
@@ -15,17 +18,18 @@
 .wrapper:disabled {
     opacity: 0.7;
     cursor: not-allowed;
-    color: #dcdada;
 }
 
 .theme-contained {
-    background-color: blue;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
 }
 
 .theme-outlined {
-    border: 1px solid blue;
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
 }
 
 .theme-text {
-    color: blue;
+    color: var(--color-link);
 }
