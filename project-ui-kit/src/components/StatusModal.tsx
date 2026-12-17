@@ -13,8 +13,7 @@ const StatusModal = () => {
             <UiModal open={open} onClose={() => setOpen(false)}>
                 <UiModal.Header>Заголовок</UiModal.Header>
                 <UiModal.Body>
-                    Текст для контента. Текст для контента. Текст для контента. Текст для
-                    контента. Текст для контента.{" "}
+                    Текст для модального окна. Текст для модального окна. Текст для модального окна.{" "}
                 </UiModal.Body>
                 <UiModal.Footer>Подвал</UiModal.Footer>
             </UiModal>
