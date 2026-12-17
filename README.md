@@ -5,11 +5,12 @@
 ---
 
 ## Демо и ссылки
+- **Репозиторий библиотеки:** https://github.com/Anastttasia/ui-kit-lib
 - **Деплой UI-Kit (Storybook):** https://ui-kit-system-design.vercel.app/ 
 - **NPM-пакет:** https://www.npmjs.com/package/net-ui-1
 
-- **Репозиторий лендинга:**
-- **Лендинг (Production):** [https://vercel.app](https://vercel.app)
+- **Репозиторий лендинга:** https://github.com/Anastttasia/System-design
+- **Деплой лендинга:** 
 
 ---
 
