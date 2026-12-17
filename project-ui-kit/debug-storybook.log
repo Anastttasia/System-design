@@ -1,0 +1,39 @@
+[15:46:58.909] [INFO] storybook v11.0.6
+[15:46:59.433] [DEBUG] Getting package.json info for C:/Users/Nastya/Desktop/7 семестр/Дизайн системы/System-design/project-ui-kit/package.json...
+[15:46:59.632] [DEBUG] Could not determine @babel/preset-env version in use. In case of runtime errors with @babel/preset-env, you may need to set the babelRemoveBugfixes feature flag in your `main.ts` file.
+[15:47:00.003] [WARN] 🚨 Unable to index ./src/ui-rit/UiInput/UiInput.mdx:
+  Error: Unknown identifier UiInput
+    at getOfImportPath (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:11815:9)
+    at extractMeta (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:11850:7)
+    at analyzeParsedMdx (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:11895:22)
+    at analyzeMdx (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:11899:33)
+    at _StoryIndexGenerator.extractDocs (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:12275:91)
+    at async _StoryIndexGenerator.extract (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:12150:45)
+    at async file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:12144:208
+    at async Promise.all (index 1)
+    at async _StoryIndexGenerator.initialize (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:12138:5)
+    at async file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/core-server/presets/common-preset.js:2437:10
+[15:47:00.004] [DEBUG] Failed to send the story index to the test runner, Error:
+[15:47:00.004] [DEBUG] {
+  "indexingErrors": [
+    {
+      "message": "Unknown identifier UiInput",
+      "importPaths": [
+        ".\\src\\ui-rit\\UiInput\\UiInput.mdx"
+      ]
+    }
+  ],
+  "message": "Unable to index ./src/ui-rit/UiInput/UiInput.mdx"
+}
+[15:47:00.810] [DEBUG] Serving static files from project-ui-kit/node_modules/@chromatic-com/storybook/assets at /addon-visual-tests-assets
+[15:47:00.810] [INFO] Starting...
+[15:47:00.990] [DEBUG] Starting preview..
+[15:47:01.112] [ERROR] Failed to build the preview
+[15:47:01.113] [ERROR] Error: Unable to index ./src/ui-rit/UiInput/UiInput.mdx
+    at _StoryIndexGenerator.buildIndex (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:12444:13)
+    at _StoryIndexGenerator.computeIndexAndStats (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:12407:34)
+    at async _StoryIndexGenerator.getIndex (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/storybook/dist/_node-chunks/chunk-BB25X2TC.js:12388:13)
+    at async refreshStoryIndex (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/@storybook/addon-vitest/dist/preset.js:192:17)
+    at async sendStoryIndexToTestRunner (file:///C:/Users/Nastya/Desktop/7%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/System-design/project-ui-kit/node_modules/@storybook/addon-vitest/dist/preset.js:201:3)
+[15:47:01.113] [WARN] Broken build, fix the error above.
+You may need to refresh the browser.

@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { UiButton, UiModal } from "../ui-rit";
+import { UiButton, UiModal } from "net-ui-1";
 
 const StatusModal = () => {
     const [open, setOpen] = useState(false);
@@ -13,7 +13,8 @@ const StatusModal = () => {
             <UiModal open={open} onClose={() => setOpen(false)}>
                 <UiModal.Header>Заголовок</UiModal.Header>
                 <UiModal.Body>
-                    Текст для модального окна. Текст для модального окна. Текст для модального окна.{" "}
+                    Текст для контента. Текст для контента. Текст для контента. Текст для
+                    контента. Текст для контента.{" "}
                 </UiModal.Body>
                 <UiModal.Footer>Подвал</UiModal.Footer>
             </UiModal>

@@ -1,50 +1,27 @@
-import { Text, Paper, Title, Select, Button } from "@mantine/core";
+import { UiButton, UiInput } from "net-ui-1";
+
 import { useState } from "react";
 
-// const books = ["Фантастика", "Приключения", "Экшен"];
-const books = [
-    {
-        label: "Приключения",
-        value: 1,
-    },
-    {
-        label: "Экшен",
-        value: 2,
-    },
-    {
-        label: "Фэнтези",
-        value: 3,
-    },
-];
-
 const Feedback = () => {
-    const [select, setSelect] = useState<number | null>(null);
-
-    const handleChange = (value: number | null) => {
-        setSelect(value);
-    };
+    const [input, setInput] = useState<string>("");
 
     const submit = () => {
-        console.log("select", select);
+        console.log("input", input);
     };
 
     return (
-        <Paper shadow="lg" radius="lg" p="xl">
-            <Title order={3}>Оставьте заявку</Title>
+        <div>
+            <h3>Оставьте заявку</h3>
 
-            <Select
-                onChange={handleChange}
-                label="Выберите жанр книги"
-                placeholder="Книги"
-                data={books}
-            />
+            {input}
+            <UiInput value={input} setValue={setInput} />
 
-            <Text>*Мы обработаем вашу заявку</Text>
+            <div>*Мы обработаем вашу заявку</div>
 
-            <Button variant="filled" onClick={submit}>
+            <UiButton theme="contained" onClick={submit}>
                 Отправить
-            </Button>
-        </Paper>
+            </UiButton>
+        </div>
     );
 };
 

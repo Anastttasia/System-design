@@ -5,9 +5,9 @@
 ---
 
 ## Демо и ссылки
+- **Деплой UI-Kit (Storybook):** https://ui-kit-system-design.vercel.app/ 
+- **NPM-пакет:** https://www.npmjs.com/package/net-ui-1
 
-- **Документация UI-Kit (Storybook):** [https://vercel.app](https://vercel.app)
-- **NPM-пакет:** [@your-scope/ui-kit](https://npmjs.com)
 - **Репозиторий лендинга:**
 - **Лендинг (Production):** [https://vercel.app](https://vercel.app)
 

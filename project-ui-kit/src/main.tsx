@@ -1,18 +1,15 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { ThemeProvider } from "./ui-rit";
+import { ThemeProvider } from "net-ui-1";
 import App from "./App.tsx";
-import MantinWidthUiTheme from "./components/MantinWidthUiTheme.tsx";
 
+import "net-ui-1/styles.css";
 import "./index.css";
-import "@mantine/core/styles.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <ThemeProvider>
-      <MantinWidthUiTheme>
-        <App />
-      </MantinWidthUiTheme>
+      <App />
     </ThemeProvider>
   </StrictMode>,
 );
