@@ -10,7 +10,7 @@
 - **NPM-пакет:** https://www.npmjs.com/package/net-ui-1
 
 - **Репозиторий лендинга:** https://github.com/Anastttasia/System-design
-- **Деплой лендинга:** 
+- **Деплой лендинга:** https://app-system-design.vercel.app/
 
 ---
 
