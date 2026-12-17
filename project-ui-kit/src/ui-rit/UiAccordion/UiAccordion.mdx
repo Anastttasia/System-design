@@ -1,0 +1,24 @@
+import { Meta, Title, Subtitle, Primary, Controls, Stories, Canvas } from '@storybook/addon-docs/blocks';
+import * as UiAccordionStories from './UiAccordion.stories';
+
+<Meta of={UiAccordionStories} />
+
+# UiAccordion
+
+Интерактивный список раскрывающихся секций для блока часто задаваемых вопросов (FAQ).
+
+## Базовый пример
+
+<Canvas of={UiAccordionStories.Default} />
+
+## Пропсы
+
+<Controls of={UiAccordionStories.Default} />
+
+## Варианты использования
+
+### Открытый первый пункт по умолчанию
+<Canvas of={UiAccordionStories.WithDefaultOpen} />
+
+### Одновременное открытие нескольких пунктов
+<Canvas of={UiAccordionStories.AllowMultiple} />

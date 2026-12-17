@@ -1,0 +1,140 @@
+.ui-navbar {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.ui-navbar--sticky {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.ui-navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 1200px;
+    min-height: 64px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.ui-navbar-logo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.ui-navbar-nav {
+    display: flex;
+    align-items: center;
+}
+
+.ui-navbar-list {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ui-navbar-link {
+    font-size: 14px;
+    font-weight: 500;
+    color: #475569;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.ui-navbar-link:hover {
+    color: #2563eb;
+}
+
+.ui-navbar-link--active {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.ui-navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ui-navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ui-navbar-actions-mobile {
+    display: none;
+}
+
+.ui-navbar-burger {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: transparent;
+    font-size: 18px;
+    color: #0f172a;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .ui-navbar-container {
+        position: relative;
+    }
+
+    .ui-navbar-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 16px 24px 20px;
+        background-color: #ffffff;
+        border-bottom: 1px solid #e2e8f0;
+        box-shadow: 0 8px 16px rgba(15, 23, 42, 0.08);
+    }
+
+    .ui-navbar-nav--open {
+        display: flex;
+    }
+
+    .ui-navbar-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .ui-navbar-actions {
+        display: none;
+    }
+
+    .ui-navbar-actions-mobile {
+        display: flex;
+        gap: 12px;
+        padding-top: 8px;
+        border-top: 1px solid #f1f5f9;
+        width: 100%;
+    }
+
+    .ui-navbar-burger {
+        display: flex;
+    }
+}

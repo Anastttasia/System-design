@@ -1,0 +1,22 @@
+import { Meta, Title, Subtitle, Primary, Controls, Stories, Canvas } from '@storybook/addon-docs/blocks';
+
+import * as UiNavbarStories from './UiNavbar.stories';
+
+<Meta of={UiNavbarStories} />
+
+# UiNavbar
+
+Адаптивная шапка сайта с логотипом, навигационными ссылками, слотом для кнопок действий и мобильным меню.
+
+## Базовый пример
+
+<Canvas of={UiNavbarStories.Default} />
+
+## Пропсы
+
+<Controls of={UiNavbarStories.Default} />
+
+## Варианты использования
+
+### С кнопкой действия
+<Canvas of={UiNavbarStories.WithActions} />

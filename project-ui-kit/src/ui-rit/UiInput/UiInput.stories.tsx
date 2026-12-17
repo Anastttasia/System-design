@@ -1,37 +1,40 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-import { useArgs } from "storybook/preview-api";
-import { fn } from "storybook/test";
-import UiInput from "./UiInput";
+import type { Meta, StoryObj } from '@storybook/react';
+import { UiInput } from './UiInput';
 
-const meta = {
-    title: "Ui-Kit/UiInput",
+const meta: Meta<typeof UiInput> = {
+    title: 'UI-Kit/UiInput',
     component: UiInput,
     args: {
-        value: "",
-        setValue: fn(),
-        "aria-label": "Текст",
+        label: 'Email',
+        placeholder: 'name@example.com',
+        hint: 'Используйте рабочий адрес',
     },
-    // UiInput контролируемый: без обновления args поле не меняется при вводе
-    render: function Render(args) {
-        const [, updateArgs] = useArgs();
-
-        const setValue = (value: string) => {
-            args.setValue(value);
-            updateArgs({ value });
-        };
-
-        return <UiInput {...args} setValue={setValue} />;
-    },
-} satisfies Meta<typeof UiInput>;
-
-type Story = StoryObj<typeof meta>;
-
-export const Basic: Story = {};
-
-export const Filled: Story = {
-    args: {
-        value: "Текст в поле",
+    argTypes: {
+        onChange: { action: 'changed' },
     },
 };
 
 export default meta;
+type Story = StoryObj<typeof UiInput>;
+
+export const Default: Story = {};
+
+export const WithValue: Story = {
+    args: {
+        defaultValue: 'user@company.ru',
+    },
+};
+
+export const WithError: Story = {
+    args: {
+        defaultValue: 'wrong-email',
+        error: 'Введите корректный email',
+    },
+};
+
+export const Disabled: Story = {
+    args: {
+        defaultValue: 'Заблокированное значение',
+        disabled: true,
+    },
+};

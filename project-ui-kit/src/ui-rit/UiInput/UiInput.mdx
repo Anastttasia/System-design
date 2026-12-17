@@ -1,0 +1,26 @@
+import { Meta, Title, Subtitle, Primary, Controls, Stories, Canvas } from '@storybook/addon-docs/blocks';
+
+import * as UiInputStories from './UiInput.stories'
+
+<Meta of={UiInputStories} />
+
+# UiInput
+
+Текстовое поле ввода с поддержкой подписи, подсказки и состояния ошибки. Наследует стандартные атрибуты `<input>`.
+
+## Базовый пример
+
+<Canvas of={UiInputStories.Default} />
+
+## Пропсы
+
+<Controls of={UiInputStories.Default} />
+
+## Состояния
+
+### Ошибка валидации
+<Canvas of={UiInputStories.WithError} />
+
+### Отключённое поле
+<Canvas of={UiInputStories.Disabled} />
+```

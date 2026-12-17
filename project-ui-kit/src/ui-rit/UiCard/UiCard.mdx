@@ -1,0 +1,25 @@
+import { Meta, Title, Subtitle, Primary, Controls, Stories, Canvas } from '@storybook/addon-docs/blocks';
+
+import * as UiCardStories from './UiCard.stories';
+
+<Meta of={UiCardStories} />
+
+# UiCard
+
+Контейнер для группировки связанной информации: карточек услуг, тарифов, кейсов или преимуществ.
+
+## Базовый пример
+
+<Canvas of={UiCardStories.Default} />
+
+## Пропсы
+
+<Controls of={UiCardStories.Default} />
+
+## Варианты оформления
+
+### Карточка с бейджем и футером
+<Canvas of={UiCardStories.WithBadgeAndFooter} />
+
+### Карточка с изображением
+<Canvas of={UiCardStories.WithImage} />
