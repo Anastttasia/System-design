@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import styles from './styles.module.css';
 
 export interface UiNavbarItem {
@@ -15,6 +15,8 @@ export interface UiNavbarProps {
     logoHref?: string;
     /** Пункты навигационного меню */
     items: UiNavbarItem[];
+    /** Внешнее управление активным пунктом по id (опционально) */
+    activeItemId?: string;
     /** Дополнительные элементы справа (кнопки, переключатель темы и т.д.) */
     actions?: React.ReactNode;
     /** Фиксировать шапку при прокрутке страницы */
@@ -28,12 +30,26 @@ export const UiNavbar: React.FC<UiNavbarProps> = ({
     logo,
     logoHref = '#',
     items,
+    activeItemId,
     actions,
     sticky = false,
     onItemClick,
     className = '',
 }) => {
     const [isMobileOpen, setIsMobileOpen] = useState(false);
+
+    const initialActiveId =
+        activeItemId ?? items.find((item) => item.active)?.id ?? items[0]?.id ?? '';
+
+    const [selectedId, setSelectedId] = useState<string>(initialActiveId);
+
+    useEffect(() => {
+        if (activeItemId !== undefined) {
+            setSelectedId(activeItemId);
+        }
+    }, [activeItemId]);
+
+    const currentActiveId = activeItemId !== undefined ? activeItemId : selectedId;
 
     const headerClasses = [
         styles['ui-navbar'],
@@ -44,6 +60,9 @@ export const UiNavbar: React.FC<UiNavbarProps> = ({
         .join(' ');
 
     const handleLinkClick = (item: UiNavbarItem, event: React.MouseEvent<HTMLAnchorElement>) => {
+        if (activeItemId === undefined) {
+            setSelectedId(item.id);
+        }
         setIsMobileOpen(false);
         onItemClick?.(item, event);
     };
@@ -60,18 +79,22 @@ export const UiNavbar: React.FC<UiNavbarProps> = ({
                     className={`${styles['ui-navbar-nav']} ${isMobileOpen ? styles['ui-navbar-nav--open'] : ''}`}
                 >
                     <ul className={styles['ui-navbar-list']}>
-                        {items.map((item) => (
-                            <li key={item.id} className={styles['ui-navbar-item']}>
-                                <a
-                                    href={item.href}
-                                    aria-current={item.active ? 'page' : undefined}
-                                    className={`${styles['ui-navbar-link']} ${item.active ? styles['ui-navbar-link--active'] : ''}`}
-                                    onClick={(event) => handleLinkClick(item, event)}
-                                >
-                                    {item.label}
-                                </a>
-                            </li>
-                        ))}
+                        {items.map((item) => {
+                            const isActive = item.id === currentActiveId;
+
+                            return (
+                                <li key={item.id} className={styles['ui-navbar-item']}>
+                                    <a
+                                        href={item.href}
+                                        aria-current={isActive ? 'page' : undefined}
+                                        className={`${styles['ui-navbar-link']} ${isActive ? styles['ui-navbar-link--active'] : ''}`}
+                                        onClick={(event) => handleLinkClick(item, event)}
+                                    >
+                                        {item.label}
+                                    </a>
+                                </li>
+                            );
+                        })}
                     </ul>
 
                     {actions && <div className={styles['ui-navbar-actions-mobile']}>{actions}</div>}
